@@ -26,13 +26,8 @@ Hemos diseñado una interfaz donde la potencia se encuentra con el diseño, elim
 
 ### 🖼️ Vista Previa
 
-<img width="570" height="677" alt="image" src="https://github.com/user-attachments/assets/35517067-b722-4b1f-b596-933fcb07e47d" />
+<img width="1280" height="720" alt="MARKETING GITHUB" src="https://github.com/user-attachments/assets/77294684-9d96-4f3f-b54f-8854fe0903d0" />
 
-<img width="566" height="807" alt="image" src="https://github.com/user-attachments/assets/281f2079-0290-4d4f-9964-01f3af242903" />
-
-<img width="625" height="592" alt="image" src="https://github.com/user-attachments/assets/eb1918a2-57a3-454a-add8-e6dd72cb36a7" />
-
-<img width="632" height="632" alt="image" src="https://github.com/user-attachments/assets/307d1948-0af8-470d-9777-a21a2ba73898" />
 
 
 > **Nota:** Nexora Suite ha sido desarrollada para ofrecer una experiencia sencilla y autónoma. No requiere conocimientos técnicos para su uso.
