@@ -1,0 +1,32 @@
+name: Eliminar instaladores de versiones anteriores
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  limpiar-releases-viejos:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Borrar assets de releases anteriores
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          LATEST_TAG: ${{ github.event.release.tag_name }}
+        run: |
+          # Obtiene todos los tags de releases publicados excepto el que acabas de subir
+          OLD_TAGS=$(gh release list --repo "$REPO" --limit 100 --json tagName -q ".[] | select(.tagName != \"$LATEST_TAG\") | .tagName")
+
+          for tag in $OLD_TAGS; do
+            echo "Procesando versión anterior: $tag"
+            # Obtiene los nombres de los archivos adjuntos (.exe, .zip, etc.) de ese release
+            ASSETS=$(gh release view "$tag" --repo "$REPO" --json assets -q ".assets[].name")
+            
+            for asset in $ASSETS; do
+              echo "Eliminando instalador $asset de $tag..."
+              gh release delete-asset "$tag" "$asset" --repo "$REPO" --yes
+            done
+          done
