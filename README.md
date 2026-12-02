@@ -1,4 +1,4 @@
-# Nexora Suite
+# Nexora Core, Suite y Free Trial
 ## Tu experiencia en Spotify, elevada a otro nivel.
 
 Nexora Suite es la herramienta definitiva diseñada para usuarios que buscan **control total, elegancia y personalización** en su experiencia de Spotify añadiendo marketplace.
